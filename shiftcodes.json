@@ -6,11 +6,22 @@
       "attribution": "Data provided by https://mentalmars.com",
       "permalink": "https://raw.githubusercontent.com/ugoogalizer/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "human": "2026-12-17 21:43:29.733000+00:00"
+        "human": "2026-12-19 19:42:52.943252+00:00"
       },
-      "newcodecount": 6
+      "newcodecount": 2
     },
     "codes": [
+      {
+        "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinLocal Flavor",
+        "archived": "2026-12-19 19:42:33.650292+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
         "type": "shift",
@@ -27,9 +38,9 @@
         "type": "shift",
         "game": "Borderlands 4",
         "platform": "universal",
-        "reward": "Slay Ride Weapon SkinGolden Keys ",
+        "reward": "Weapon SkinBad Augury",
         "archived": "2026-12-17 17:42:33.698357+00:00",
-        "expires": "Jan 27, 2027",
+        "expires": "Dec 31, 2030",
         "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
@@ -144,11 +155,22 @@
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
+        "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinLocal Flavor",
+        "archived": "2026-12-19 19:42:33.650292+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
         "code": "3SFJT-SRZ5W-C6J3C-JTTBT-XCR3F",
         "type": "shift",
         "game": "Borderlands 4",
         "platform": "universal",
-        "reward": "Weapon SkinSlay Ride",
+        "reward": "Weapon SkinBad Augury",
         "archived": "2026-12-17 17:42:33.698357+00:00",
         "expires": "Dec 31, 2030",
         "expired": false,
