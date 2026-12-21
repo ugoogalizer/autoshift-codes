@@ -6,11 +6,22 @@
       "attribution": "Data provided by https://mentalmars.com",
       "permalink": "https://raw.githubusercontent.com/ugoogalizer/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "human": "2026-12-19 19:42:52.943252+00:00"
+        "human": "2026-12-21 19:42:52.235573+00:00"
       },
       "newcodecount": 2
     },
     "codes": [
+      {
+        "code": "TSRTB-BSSWC-CR3TW-T3TBB-ZJFXH",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinWave Collapse",
+        "archived": "2026-12-21 19:42:33.511053+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
         "type": "shift",
@@ -151,6 +162,17 @@
         "reward": "1 Golden Key",
         "archived": "2026-01-30 17:45:37.701452+00:00",
         "expires": "???",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
+        "code": "TSRTB-BSSWC-CR3TW-T3TBB-ZJFXH",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinWave Collapse",
+        "archived": "2026-12-21 19:42:33.511053+00:00",
+        "expires": "Dec 31, 2030",
         "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
